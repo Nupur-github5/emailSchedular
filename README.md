@@ -4,10 +4,7 @@ A full-stack email job scheduler: an Express + TypeScript API, a separate BullMQ
 through Ethereal SMTP, and a React dashboard with Google login, a compose flow, scheduled and sent tabs,
 search, and Slack alerts when the rate limit is hit.
 
-- **Run it:** [HOW_TO_RUN.md](HOW_TO_RUN.md)
-- **Set it up on a new laptop (accounts, env vars):** [HANDOVER.md](HANDOVER.md)
-- **Test it:** [TESTING.md](TESTING.md)
-
+- 
 ## Architecture
 
 ```
